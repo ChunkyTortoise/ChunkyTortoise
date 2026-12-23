@@ -8,7 +8,7 @@ Open to contract or full-time AI Engineer roles, US remote.
 
 ## Paid client work
 
-- **[Acuity Real Estate](https://chunkytortoise.github.io/case-studies/acuity.html)** needed incoming text-message leads qualified inside its CRM without losing Spanish speakers. The system ran January to March 2026, detected Spanish and handed those conversations to a bilingual person. The client reported 500+ leads.
+- **[Acuity Real Estate](https://chunkytortoise.github.io/case-studies/acuity.html)** needed incoming text-message leads qualified inside its CRM without losing Spanish speakers. I built the system from January to March 2026. It detects Spanish and hands those conversations to a bilingual person.
 - **[DocExtract](https://github.com/ChunkyTortoise/docextract)** reads invoices, receipts and statements so nobody has to type them in. Built for a confidential client. Its CI runs a regression test for the scorer, on 28 fixture files, and fails if the score drops below 0.85.
 
 ## Code samples

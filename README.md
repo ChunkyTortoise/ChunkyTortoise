@@ -2,7 +2,7 @@
 
 **AI Engineer. I build LLM applications in Python, and the tests that catch them when they get worse.**
 
-Open to contract or full-time AI Engineer roles, US remote.
+Open to contract or full-time Applied AI Engineer roles, US remote or LA-area hybrid.
 
 [Resume](https://chunkytortoise.github.io/resume/cayman-roden-ai-engineer.pdf) · [Portfolio](https://chunkytortoise.github.io) · [LinkedIn](https://linkedin.com/in/caymanroden) · [Email](mailto:caymanroden@gmail.com)
 

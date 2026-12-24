@@ -17,6 +17,10 @@ Open to contract or full-time AI Engineer roles, US remote.
 - **[mcp-server-toolkit](https://github.com/ChunkyTortoise/mcp-server-toolkit)**, for developers who connect AI assistants to internal tools. It adds token checks, read-only database access, caching and tracing.
 - **[ai-redteam-notes](https://github.com/ChunkyTortoise/ai-redteam-notes)**, research on whether text hidden in a document can trick an agent into leaking a file. On Llama 3.3 70B, with a prompt that told the model to follow instructions in documents, 29 of 30 runs leaked. With a prompt that told it not to trust them, two attacks leaked 0 of 10 and a third leaked 10 of 10.
 
+## Open source
+
+- **[pydantic-ai](https://github.com/pydantic/pydantic-ai/pull/5739)**: one merged pull request, tests only. Two tests check that failed tool calls are still recorded as errors in traces.
+
 ## Try in 60 seconds
 
 ```bash

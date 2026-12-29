@@ -8,8 +8,8 @@ Open to contract or full-time Applied AI Engineer roles, US remote or LA-area hy
 
 ## Paid client work
 
-- **[Acuity Real Estate](https://chunkytortoise.github.io/case-studies/acuity.html)** needed incoming text-message leads qualified inside its CRM without losing Spanish speakers. From January to March 2026 I built the system and deployed it to the client's hosting account. It detects Spanish and hands those conversations to a bilingual person. I listed the 226 automations already in the CRM and held signoff until the client removed the ones that conflicted.
-- **[DocExtract](https://github.com/ChunkyTortoise/docextract)** reads invoices, receipts and statements, returns their details as structured fields and sends doubtful ones to a person. Built for a confidential client. [Open the demo](https://docextract-demo.streamlit.app): stored samples, no sign-in, no model call.
+- **[Acuity Real Estate](https://chunkytortoise.github.io/case-studies/acuity.html)** needed incoming text-message leads qualified inside its CRM without losing Spanish speakers. From January to March 2026 I built the system and deployed it to the client's hosting account. It detects Spanish and hands those conversations to a bilingual person. I listed the 226 workflows already in the CRM, and the client deleted the three that conflicted before signoff.
+- **[DocExtract](https://github.com/ChunkyTortoise/docextract)** reads invoices, receipts and bank statements, returns the details as fields, and sends doubtful ones to a person. Built for a confidential client. [Open the demo](https://docextract-demo.streamlit.app): stored samples, no sign-in, no model call.
 
 ## Code samples
 

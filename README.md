@@ -15,7 +15,7 @@ Open to contract or full-time Applied AI Engineer roles, US remote or LA-area hy
 
 - **[llm-reviewer-path](https://github.com/ChunkyTortoise/llm-reviewer-path)**, for teams that let an AI agent change records. Postgres refuses the change until a separate approver login has approved it.
 - **[mcp-server-toolkit](https://github.com/ChunkyTortoise/mcp-server-toolkit)**, for developers who connect AI assistants to internal tools. It adds token checks, read-only database access, caching and tracing.
-- **[mcp-agent-attack-harness](https://github.com/ChunkyTortoise/mcp-agent-attack-harness)** measures whether an uploaded document can make an AI agent call tools its user never asked for. In 240 scored attack runs on two Claude models, none succeeded, so it cannot yet show that the defense helps.
+- **[mcp-agent-attack-harness](https://github.com/ChunkyTortoise/mcp-agent-attack-harness)** measures whether an uploaded document can make an AI agent call tools its user never asked for. With no defense, Claude Haiku did something nobody asked for in 15 of 60 test runs; with two defenses on, 0 of 60. On Claude Sonnet it was 5 and 0, which could be chance.
 
 ## Open source
 
